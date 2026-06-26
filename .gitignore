@@ -1,0 +1,26 @@
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ChromaDB & Vector Stores
+ChromaDB/
+
+# Data & Uploads
+data/
+logs/
+
+# Test outputs & OCR temp files
+*_searchable.pdf
+*.txt
+!requirements.txt
+
+# Local Environment Config
+.env

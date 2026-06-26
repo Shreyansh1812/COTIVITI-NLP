@@ -1,0 +1,11 @@
+# Requirements for Cotiviti Project
+streamlit
+Docling
+llama-index
+llama-index-embeddings-openai
+liteLLM
+instructor
+pydantic
+chromadb
+sentence-transformers
+python-dotenv

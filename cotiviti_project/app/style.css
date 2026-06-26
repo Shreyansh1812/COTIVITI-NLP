@@ -1,0 +1,174 @@
+/* Custom styling for Cotiviti Clinical NLP Dashboard */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Apply font across the Streamlit App */
+html, body, [class*="css"], .stApp {
+    font-family: 'Outfit', sans-serif !important;
+    background-color: #F8FAFC;
+}
+
+/* Gradient Header Styling */
+.gradient-header {
+    background: linear-gradient(135deg, #1E3A8A 0%, #0D9488 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700 !important;
+    font-size: 2.5rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.gradient-subheader {
+    color: #475569;
+    font-weight: 400 !important;
+    font-size: 1.1rem !important;
+    margin-bottom: 2rem !important;
+}
+
+/* Premium Card Layout */
+.custom-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    margin-bottom: 24px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.custom-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Badge System */
+.badge-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 4px;
+}
+
+.badge-success {
+    background-color: #D1FAE5 !important;
+    color: #065F46 !important;
+    border: 1px solid #A7F3D0;
+}
+
+.badge-warning {
+    background-color: #FEF3C7 !important;
+    color: #92400E !important;
+    border: 1px solid #FDE68A;
+}
+
+.badge-danger {
+    background-color: #FEE2E2 !important;
+    color: #991B1B !important;
+    border: 1px solid #FCA5A5;
+}
+
+.badge-info {
+    background-color: #E0F2FE !important;
+    color: #0369A1 !important;
+    border: 1px solid #BAE6FD;
+}
+
+/* Timeline & Processing Steps */
+.step-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0;
+    position: relative;
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    z-index: 2;
+}
+
+.step-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #E2E8F0;
+    color: #64748B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: 3px solid #F1F5F9;
+    transition: all 0.3s ease;
+}
+
+.step-active .step-circle {
+    background: #1E3A8A;
+    color: #FFFFFF;
+    border-color: #DBEAFE;
+    box-shadow: 0 0 0 4px rgba(30, 58, 138, 0.2);
+}
+
+.step-complete .step-circle {
+    background: #0D9488;
+    color: #FFFFFF;
+    border-color: #CCFBF1;
+}
+
+.step-label {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #64748B;
+    text-align: center;
+}
+
+.step-active .step-label {
+    color: #1E3A8A;
+    font-weight: 600;
+}
+
+.step-complete .step-label {
+    color: #0D9488;
+    font-weight: 600;
+}
+
+/* Evidence Highlight styling */
+.evidence-highlight {
+    background-color: #FEF08A;
+    font-weight: 600;
+    padding: 2px 4px;
+    border-radius: 4px;
+    color: #1E293B;
+}
+
+.evidence-box {
+    background-color: #F8FAFC;
+    border-left: 4px solid #0D9488;
+    padding: 16px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Sidebar Styling Overrides */
+section[data-testid="stSidebar"] {
+    background-color: #0F172A !important;
+}
+
+section[data-testid="stSidebar"] h1, 
+section[data-testid="stSidebar"] h2, 
+section[data-testid="stSidebar"] h3, 
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label {
+    color: #F1F5F9 !important;
+}
